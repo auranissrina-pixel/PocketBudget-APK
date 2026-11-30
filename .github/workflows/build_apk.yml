@@ -29,13 +29,18 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
 
+      - name: Accept Android Licenses
+        run: |
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
+          yes | flutter doctor --android-licenses || true
+
       - name: Install Flet
         run: |
           pip install -r requirements.txt
 
       - name: Build APK
         run: |
-          flet build apk --project "PocketBudget" --org "com.pocketbudget.app"
+          yes | flet build apk --project "PocketBudget" --org "com.pocketbudget.app"
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
