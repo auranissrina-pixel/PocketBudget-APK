@@ -17,13 +17,13 @@ Aplikasi catatan keuangan harian sederhana untuk Android yang dibuat pakai Pytho
 ## Lampiran & Dokumentasi
 
 ### Tampilan Aplikasi
-![Tampilan Aplikasi](docs/tampilan_app.png)
+![Tampilan Aplikasi](docs/tampilan_app.png.jpeg)
 
 ### Flowchart Program
-![Flowchart](docs/flowchart.png)
+![Flowchart](docs/Flowchart.drawio.png)
 
 ### Bukti Collaborator
-![Bukti Collaborator](docs/collaborator.png)
+![Bukti Collaborator](docs/Screenshot%20(664).png)
 
 ## Cara Menjalankan di Laptop
 1. Install library Flet dulu lewat terminal:
