@@ -113,4 +113,4 @@ def main(page: ft.Page):
     )
     perbarui_tampilan()
 
-ft.app(target=main)
+ft.run(main)
